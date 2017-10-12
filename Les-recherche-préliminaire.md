@@ -11,4 +11,7 @@ Allons maintenant dans l'autre sens et écrivons 77 en base 2. Il s'agit de fair
 
 77 s'écrit donc en base 2: 1001101.
 **Conversion hexadécimal - binaire**
+
 ![](https://image.noelshack.com/fichiers/2017/41/4/1507789451-aaaaaaaaaaaaaaaa.png)
+
+![](https://image.noelshack.com/fichiers/2017/41/4/1507789595-zzzzzzzzzzzzzzzzzzzzzzzzz.png)
