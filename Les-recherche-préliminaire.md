@@ -15,3 +15,8 @@ Allons maintenant dans l'autre sens et écrivons 77 en base 2. Il s'agit de fair
 ![](https://image.noelshack.com/fichiers/2017/41/4/1507789451-aaaaaaaaaaaaaaaa.png)
 
 ![](https://image.noelshack.com/fichiers/2017/41/4/1507789595-zzzzzzzzzzzzzzzzzzzzzzzzz.png)
+
+
+**Pour ce qui on encore du mal à comprendre les conversions je vous conseil :**
+
+https://www.youtube.com/watch?v=Q7ktaIlmyi8
